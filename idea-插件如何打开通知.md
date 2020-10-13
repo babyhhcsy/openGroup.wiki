@@ -9,4 +9,4 @@
 	    );
 	    Notifications.Bus.notify(notification, context.getProject());
 
-[1]:	https://raw.githubusercontent.com/wiki/babyhcsy/openGroup/WX20201013-143541.png
+[1]:	https://raw.githubusercontent.com/wiki/babyhcsy/openGroup/WX20201013-143541.png "图片"
